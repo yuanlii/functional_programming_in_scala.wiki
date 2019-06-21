@@ -7,19 +7,27 @@ res0: Int = 3
 ```
  
 ```scala
-def balance(chars: List[Char]): Boolean = 
-      def isbalance(chars :list[Char], stack: List[Char]): 
+ /**
+   * Exercise 2
+   */
+    def balance(chars: List[Char]): Boolean = {
+      def isbalance(chars :list[Char], stack: List[Char]): Boolean = 
+        
+          def isMatching(x: Char, y: Char):
+            val open = '('
+            val close = ')'
+            open.indexOf(x) == close.indexOf(y)
+        
           if (chars.isEmpty) {stack.isEmpty}
           else if (char.first == '(') {
            isbalance(char.tails, stack + char.first)
           }
           else if (char.first == ')') { 
-            NOT chars.isEmpty AND isMatching(chars.first, stack[-1]
-            AND isbalance(chars.tails, stack.tails)
+            ! chars.isEmpty && isMatching(chars.first, stack[-1]
+            && isbalance(chars.tails, stack.tails)
             }
           else {
             println("invalid character")
           }
-    
-    def isMatching():...
+  } 
 ```
