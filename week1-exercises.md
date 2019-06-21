@@ -1,4 +1,14 @@
-### Exercise 2: trying...
+### Exercise 1: Pascal's triangle
+```scala
+ /**
+   * Exercise 1
+   */
+    def pascal(c: Int, r: Int): Int = 
+      if (c==0 || c==r) 1 
+      else pascal(c-1,r-1) + pascal(c,r-1)
+```
+
+### Exercise 2: parenthesis checker
 - [reference](https://gist.github.com/ngocdaothanh/3764694)
 - scala List().indexOf() method: [reference](https://stackoverflow.com/questions/17873698/finding-the-index-of-an-element-in-a-list-scala)
 ```
