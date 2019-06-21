@@ -1,4 +1,5 @@
 ### Exercise 2: trying...
+- [reference](https://gist.github.com/ngocdaothanh/3764694) 
 ```scala
 def balance(chars: List[Char]): Boolean = 
       def isbalance(chars :list[Char], stack: List[Char]): 
