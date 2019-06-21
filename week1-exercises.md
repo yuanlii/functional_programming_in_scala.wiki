@@ -1,6 +1,6 @@
 ### Exercise 2: trying...
 - [reference](https://gist.github.com/ngocdaothanh/3764694)
-- scala List().indexOf() method:
+- scala List().indexOf() method: [reference](https://stackoverflow.com/questions/17873698/finding-the-index-of-an-element-in-a-list-scala)
 ```
 scala> List("Mary", "had", "a", "little", "lamb").indexOf("little")
 res0: Int = 3
