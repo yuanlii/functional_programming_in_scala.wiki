@@ -1,5 +1,11 @@
 ### Exercise 2: trying...
-- [reference](https://gist.github.com/ngocdaothanh/3764694) 
+- [reference](https://gist.github.com/ngocdaothanh/3764694)
+- scala List().indexOf() method:
+```
+scala> List("Mary", "had", "a", "little", "lamb").indexOf("little")
+res0: Int = 3
+```
+ 
 ```scala
 def balance(chars: List[Char]): Boolean = 
       def isbalance(chars :list[Char], stack: List[Char]): 
