@@ -1,3 +1,4 @@
+## General Usage with Scala and Eclipse
 All materials are stored in directory "~/workspace/progfun/".
 
 ### Import project in Eclipse
