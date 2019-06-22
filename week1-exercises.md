@@ -41,6 +41,7 @@ res0: Int = 3
 ```
 
 ### Exercise 3: Count change
+- [reference](https://gist.github.com/jasonicarter/63ddf092750c9493dfc546f151e14189)
 ```scala
   /**
    * Exercise 3
