@@ -17,29 +17,42 @@ res0: Int = 3
 ```
  
 ```scala
- /**
+  /**
    * Exercise 2
    */
     def balance(chars: List[Char]): Boolean = {
-      def isbalance(chars :list[Char], stack: List[Char]): Boolean = 
-        
-          def isMatching(x: Char, y: Char):
-            val open = '('
-            val close = ')'
-            open.indexOf(x) == close.indexOf(y)
-        
-          if (chars.isEmpty) {stack.isEmpty}
-          else if (char.first == '(') {
-           isbalance(char.tails, stack + char.first)
-          }
-          else if (char.first == ')') { 
-            ! chars.isEmpty && isMatching(chars.first, stack[-1]
-            && isbalance(chars.tails, stack.tails)
-            }
-          else {
-            println("invalid character")
-          }
-  } 
+      def check(chars: List[Char], num: Int): Boolean = {
+        if (chars.isEmpty){
+          num == 0
+        }
+        else {
+          val head = chars.head
+          val n = 
+            if(head=='(') num + 1
+            else if (head == ')') num - 1
+            else num
+          
+          if (num >= 0) check(chars.tail, n)
+          else false
+      }
+   } 
+   check(chars,0)
+}
+```
+
+### Exercise 3: Count change
+```scala
+  /**
+   * Exercise 3
+   */
+    def countChange(money: Int, coins: List[Int]): Int = {
+     def loop(money: Int, coins: List[Int]): Int = {
+       if (money < 0 || coins.isEmpty) 0
+       else if (money == 0) 1
+       else loop(money, coins.tail) + loop(money - coins.head, coins)
+     }
+     loop(money, coins)
+}
 ```
 
 ### entire homework:
@@ -78,22 +91,25 @@ object Main {
             else if (head == ')') num - 1
             else num
           
-          if (num > 0) check(chars.tail, n)
+          if (num >= 0) check(chars.tail, n)
           else false
       }
-    }
-  }
+   } 
+   check(chars,0)
+}
+        
 
   /**
    * Exercise 3
    */
-    def countChange(money: Int, coins: List[Int]): Int = 
-      if (money==0) 1
-      else if (money > 0 && !coins.isEmpty) {
-        countChange(money-coins.head, coins)
-        + countChange(money, coins.tail)
-      }
-      else 0
+    def countChange(money: Int, coins: List[Int]): Int = {
+     def loop(money: Int, coins: List[Int]): Int = {
+       if (money < 0 || coins.isEmpty) 0
+       else if (money == 0) 1
+       else loop(money, coins.tail) + loop(money - coins.head, coins)
+     }
+     loop(money, coins)
+}
 }
 
 
