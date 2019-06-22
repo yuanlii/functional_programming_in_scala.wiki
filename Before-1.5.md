@@ -1,4 +1,4 @@
-### difference: Call by name vs. Call by value
+### Difference: Call by name vs. Call by value
 - by default, scala using call-by-value, but can specify call-by-function if needed. The reason scala chooses call-by-value is because that it avoids the duplicated execution while in call-by-name. Below is an example of how to specify call-by-name using '=>' in scala.
 ```
 def constone (x: Int, y:=> Int)= 1
