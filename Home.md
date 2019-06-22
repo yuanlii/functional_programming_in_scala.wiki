@@ -20,7 +20,7 @@ source file usually located under src/scala/...
 * Under project, right click "new" -> create new scala worksheet, can run and ctrl + s (save) each time to re-run the codes (from lecture videos)
 * can also edit directly in .scala file, and in terminal cd to root directory, and run the test
 ```
-$sbt
+$ sbt
 > test
 ```
 
