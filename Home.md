@@ -42,13 +42,13 @@ $ sbt
 * test -> run the test file within test folder (initially when creating scala project, will automatically generate main folder and test folder); each time when new test cases are added, then run "test" in sbt shell, it will run newly added test cases automatically
 * reload -> refresh project model; next time run tasks, it will automatically download new dependencies added to build.sbt 
 
-### Others Commands
-quit scala shell:
-```
-scala > :q 
-```
-
 ### Using Plugins
 create a new file called "plugins.sbt" and put under "project" folder
 * pay attention to the scalastyle version, need to use the most updated version (check official website)
 
+### Others 
+Commands to quit scala shell:
+```
+scala > :q 
+```
+Good habit, inside workspace, can create a new "directory" to store all pertaining files and materials (in lecture, call it "week1"; good to keep things organized)
